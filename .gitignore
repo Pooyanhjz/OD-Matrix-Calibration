@@ -1,0 +1,20 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# OS crap
+.DS_Store
+Thumbs.db
+
+# VSCode / PyCharm / IDE settings
+.vscode/
+.idea/
+
+# Other stuff you don't want in git
+*.log
