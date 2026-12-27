@@ -16,5 +16,10 @@ Thumbs.db
 .vscode/
 .idea/
 
+# Real data and results: never commit these
+data/
+output/
+outputs/
+
 # Other stuff you don't want in git
 *.log
