@@ -58,4 +58,5 @@ Planning files are in `.planning/` (local, not in Git): `review.md` with finding
   and expected columns.
 - **README:** problem, setup, how to run, data, results, limitations.
 - **Git:** branches named `feat/`, `fix/`, `chore/` or `docs/`. Small commits with short imperative messages
-  ("Add input validation to compute_metrics"). One topic per PR.
+  ("Add input validation to compute_metrics"). One topic per PR. Do not add a Co-Authored-By line to commit messages,
+  or a "Generated with Claude Code" line to PR descriptions.
