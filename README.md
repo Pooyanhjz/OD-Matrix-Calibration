@@ -23,3 +23,9 @@ uv run python scripts/run_single_class_calibration.py --help
 ```
 
 Git ignores `data/`, `output/` and `outputs/`. Never commit real data.
+
+## Development
+
+The calibration method and the original code are my own. The refactoring,
+tests and documentation were done with Claude Code, under my direction and
+review.
